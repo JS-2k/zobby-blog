@@ -1,0 +1,140 @@
+:host {
+  display: block;
+  font-family:
+    "Segoe UI", Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  font-feature-settings:
+    "kern" 1,
+    "liga" 1,
+    "cv11" 1;
+  letter-spacing: 0;
+}
+
+h1,
+h2,
+h3,
+strong {
+  text-wrap: balance;
+}
+
+.feature-visual {
+  background:
+    linear-gradient(135deg, rgba(24, 24, 27, 0.22), rgba(24, 24, 27, 0.78)),
+    radial-gradient(circle at 72% 24%, #a855f7, transparent 32%),
+    linear-gradient(135deg, #171717, #5b21b6 54%, #111111);
+}
+
+.post-card {
+  backface-visibility: hidden;
+}
+
+.feed-card {
+  backface-visibility: hidden;
+}
+
+.feed-visual {
+  height: 178px;
+  position: relative;
+}
+
+.feed-visual-wide {
+  height: 220px;
+}
+
+.feed-visual::before,
+.feed-visual::after {
+  content: "";
+  position: absolute;
+}
+
+.feed-visual::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size: 26px 26px;
+  inset: 0;
+  opacity: 0.34;
+}
+
+.feed-visual::after {
+  background: url("/assets/Mascot.png") center / contain no-repeat;
+  bottom: 18px;
+  filter: drop-shadow(0 18px 32px rgba(0, 0, 0, 0.28));
+  opacity: 0.26;
+  right: 18px;
+  top: 18px;
+  width: 35%;
+}
+
+.visual-pricing {
+  background:
+    radial-gradient(circle at 70% 20%, rgba(168, 85, 247, 0.78), transparent 28%),
+    linear-gradient(135deg, #111111, #4c1d95 52%, #050505);
+}
+
+.visual-ai {
+  background:
+    radial-gradient(circle at 24% 26%, rgba(216, 180, 254, 0.85), transparent 24%),
+    linear-gradient(135deg, #2e1065, #111827 56%, #0a0a0a);
+}
+
+.visual-revenue {
+  background:
+    radial-gradient(circle at 78% 72%, rgba(192, 132, 252, 0.8), transparent 26%),
+    linear-gradient(135deg, #18181b, #6d28d9 58%, #0f0f0f);
+}
+
+.visual-founder {
+  background:
+    radial-gradient(circle at 28% 18%, rgba(250, 245, 255, 0.72), transparent 20%),
+    linear-gradient(135deg, #0b0b0f, #3b0764 54%, #171717);
+}
+
+.visual-public {
+  background:
+    radial-gradient(circle at 80% 22%, rgba(221, 214, 254, 0.78), transparent 24%),
+    linear-gradient(135deg, #111827, #581c87 48%, #111111);
+}
+
+.visual-shorts {
+  background:
+    radial-gradient(circle at 22% 80%, rgba(168, 85, 247, 0.78), transparent 24%),
+    linear-gradient(135deg, #020617, #7e22ce 50%, #18181b);
+}
+
+.line-clamp-2,
+.line-clamp-3 {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+}
+
+.line-clamp-2 {
+  -webkit-line-clamp: 2;
+}
+
+.line-clamp-3 {
+  -webkit-line-clamp: 3;
+}
+
+@media (max-width: 640px) {
+  .feed-visual {
+    height: 158px;
+  }
+
+  .feed-visual-wide {
+    height: 172px;
+  }
+
+  .feed-card {
+    border-radius: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

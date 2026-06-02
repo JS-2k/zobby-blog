@@ -1,12 +1,37 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import {
+  LucideArrowUpRight,
+  LucideClapperboard,
+  LucideHouse,
+  LucideMenu,
+  LucideNewspaper,
+  LucideRocket,
+  LucideSearch,
+} from '@lucide/angular';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [
+    RouterOutlet,
+    RouterLink,
+    RouterLinkActive,
+    LucideArrowUpRight,
+    LucideClapperboard,
+    LucideHouse,
+    LucideMenu,
+    LucideNewspaper,
+    LucideRocket,
+    LucideSearch,
+  ],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
 export class App {
-  protected readonly title = signal('zobby-blog');
+  protected readonly navItems = [
+    { label: 'Home', path: '/', icon: 'home' },
+    { label: 'Stories', path: '/stories', icon: 'stories' },
+    { label: 'Shorts', path: '/shorts', icon: 'shorts' },
+    { label: 'Build In Public', path: '/build-in-public', icon: 'build' },
+  ];
 }
